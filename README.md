@@ -187,5 +187,5 @@ module.exports = defineConfig({
 - All tests include proper cleanup
 - Reports are generated after test runs
 
-## 🤝 Contributing
-Feel free to add more chaos scenarios or improve existing ones. The more chaos we test for, the more resilient our application becomes!
+## 📝 Author
+Saran Kumar
