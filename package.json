@@ -1,0 +1,19 @@
+{
+  "name": "chaostesting",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Saran Kumar",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cypress": "^15.3.0"
+  },
+  "devDependencies": {
+    "cypress-log-to-output": "^1.1.2",
+    "cypress-mochawesome-reporter": "^4.0.2"
+  }
+}
